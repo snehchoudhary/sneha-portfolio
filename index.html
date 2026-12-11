@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sneha Choudhary | Full-Stack and Back-End Developer</title>
+<meta name="description" content="Sneha Choudhary builds web apps, APIs and AI features. Open to freelance projects and internships.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="wrap">
+  <a class="logo" href="#top">Sneha Choudhary</a>
+  <div><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <p class="open">Open to freelance projects and internships</p>
+    <h1>I build web apps with back-ends you can trust.</h1>
+    <p>I’m Sneha, a full-stack developer from Faridabad. I work with React, Node.js and AI tools to turn ideas into working products.</p>
+    <a class="btn" href="#contact">Start a project</a>
+    <a class="btn line" href="Sneha-Choudhary-Resume.pdf" download>Download résumé</a>
+  </div>
+  <div class="photo"><img class="tilt" src="portrait.jpg" alt="Portrait of Sneha Choudhary"><div class="scene" aria-hidden="true"><div class="cube"><b style="--t:rotateY(0deg)">React</b><b style="--t:rotateY(90deg)">Node</b><b style="--t:rotateY(180deg)">AI</b><b style="--t:rotateY(270deg)">C++</b><b style="--t:rotateX(90deg)">AWS</b><b style="--t:rotateX(-90deg)">SQL</b></div></div></div>
+</header>
+
+<section class="wrap stats">
+  <p><b>400+</b>DSA problems solved</p><p><b>20%</b>faster page loads at my internship</p><p><b>15%</b>better API response times</p><p><b>300+</b>event attendees</p>
+</section>
+
+<section class="wrap demo">
+  <div>
+    <h2>Click “Pay” twice</h2>
+    <p>A double click or a network retry shouldn’t charge anyone twice. This small simulation shows the idea behind the idempotency checks in my banking project.</p>
+    <button class="btn" id="pay">Pay ₹500</button>
+    <button class="btn line" id="reset">New payment</button>
+  </div>
+  <ul id="log" aria-live="polite"><li>Waiting for a payment.</li></ul>
+</section>
+
+<section class="wrap" id="services">
+  <h2>What I can do for you</h2>
+  <div class="grid">
+    <article><h3>Websites and web apps</h3><p>Responsive React sites and full-stack apps for businesses, startups and individuals.</p></article>
+    <article><h3>APIs and back-ends</h3><p>Node.js and Express services with login, database design and API documentation.</p></article>
+    <article><h3>AI features</h3><p>Chatbots and document search that answer from your own files, using RAG and LangChain.</p></article>
+    <article><h3>Dashboards and fixes</h3><p>Data dashboards, API integration, bug fixing and speed improvements.</p></article>
+  </div>
+</section>
+
+<section class="wrap" id="work">
+  <h2>Selected projects</h2>
+  <article class="project">
+    <h3>Banking back-end service</h3>
+    <div><p>8+ REST APIs for accounts and transactions, with a double-entry ledger, duplicate-payment protection and JWT security.</p>
+    <p class="stack">Node.js, Express, MongoDB, Swagger</p>
+    <a href="https://github.com/snehchoudhary/Bank-Transaction-Ledger-System" target="_blank" rel="noopener">Code</a><a href="https://bank-transaction-ledger-system-1.onrender.com/" target="_blank" rel="noopener">Live API</a><a href="https://bank-transaction-ledger-system-1.onrender.com/api-docs/" target="_blank" rel="noopener">API docs</a></div>
+  <h4>Architecture: how a transfer works</h4><ol class="flow"><li>Client request</li><li>Express REST API</li><li>JWT check and token blacklist</li><li>Idempotency check</li><li>Debit and credit entries in MongoDB</li><li>Balance computed from the ledger</li></ol>
+    <div class="shots"><a href="bank1.jpg" target="_blank"><img src="bank1.jpg" alt="Swagger overview of the banking API" loading="lazy"></a><a href="bank2.jpg" target="_blank"><img src="bank2.jpg" alt="Authentication and account endpoints" loading="lazy"></a></div></article>
+  <article class="project">
+    <h3>CortexAI: multi-agent AI platform</h3>
+    <div><p>AI agents that reason, call tools and search uploaded documents, built as separate auth, chat and agent services. Includes web search and Razorpay payments (test mode).</p>
+    <p class="stack">React, Node.js, LangGraph, Qdrant, Redis, Docker, AWS</p>
+    <a href="https://github.com/snehchoudhary/multi-agent-ai-platform01" target="_blank" rel="noopener">Code</a><a href="https://drive.google.com/file/d/1z59S9q3Nux07mk56nwvFWm2PhfgaDxlq/view" target="_blank" rel="noopener">Demo video</a></div>
+  <h4>Architecture</h4><ol class="flow"><li>React app</li><li>Node.js services: auth, chat, agents</li><li>LangGraph and LangChain agents</li><li>Tools: web search and document retrieval</li><li>Data: Qdrant for documents, Redis for sessions and memory</li></ol>
+    <p class="stack">Containerised with Docker, deployed on AWS</p>
+    <div class="shots"><a href="ai1.jpg" target="_blank"><img src="ai1.jpg" alt="CortexAI chat home screen" loading="lazy"></a><a href="ai2.jpg" target="_blank"><img src="ai2.jpg" alt="CortexAI web search answer" loading="lazy"></a><a href="ai3.jpg" target="_blank"><img src="ai3.jpg" alt="Razorpay test mode payment" loading="lazy"></a></div></article>
+  <article class="project">
+    <h3>Stock exchange matching engine</h3>
+    <div><p>A low-latency limit order book with price-time priority and custom memory pools. Work in progress.</p>
+    <p class="stack">C++20, CMake, STL</p>
+    <a href="https://github.com/snehchoudhary/low-latency-stock-exchange" target="_blank" rel="noopener">Code</a></div>
+  <div class="shots"><a href="ex1.jpg" target="_blank"><img src="ex1.jpg" alt="Matching engine header code" loading="lazy"></a><a href="ex2.jpg" target="_blank"><img src="ex2.jpg" alt="Price level order removal code" loading="lazy"></a></div></article>
+  <h3 class="more">Earlier front-end work</h3>
+  <div class="grid">
+    <figure><img src="gemini.jpg" alt="Gemini chatbot screen"><figcaption>Gemini chatbot</figcaption></figure>
+    <figure><img src="coffee.jpg" alt="Coffee shop website"><figcaption>Coffee shop website</figcaption></figure>
+    <figure><img src="codevox.jpg" alt="Code Vox screen"><figcaption>Code Vox, a hackathon voice-to-code app</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="sample">
+  <h2>A sample business site</h2>
+  <div class="grid"><article><h3>Sunrise Dental Clinic</h3><p>A concept site, not a real client. It shows services, timings and an appointment request form for a local clinic.</p><a class="btn line" href="sample-clinic.html" target="_blank">View sample site</a></article></div>
+</section>
+
+<section class="wrap about" id="about">
+  <img src="photo.jpg" alt="Sneha holding an award on campus" loading="lazy">
+  <div>
+    <h2>About me</h2>
+    <p>I’m studying B.Tech in Information Technology at BPSMV, Sonipat (CGPA 8.0, graduating May 2027). I’ve solved 400+ data structure and algorithm problems.</p>
+    <h3>Full-stack developer intern, Allied Engineers</h3>
+    <p>June to August 2025. Built 5+ React interfaces and dashboards handling 10,000 daily records, cut page load times by 20% and improved API response times by 15%.</p>
+    <h3>Former head of the Tech Club, Tarang Society</h3>
+    <p>Led a team of 10–12 to run 4 hackathons, ideathons and workshops for 300+ attendees.</p>
+    <h3>Skills</h3>
+    <p>JavaScript, C++, SQL, Python, React, Redux Toolkit, Node.js, Express, MongoDB, Redis, Qdrant, LangChain, LangGraph, Docker, AWS, Git, Postman</p>
+  </div>
+</section>
+
+<section class="wrap contact" id="contact">
+  <div>
+    <h2>Have a project in mind?</h2>
+    <p>Tell me what you need and your timeline.</p>
+    <p><a href="mailto:choudharysneha409@gmail.com">choudharysneha409@gmail.com</a><br><a href="https://wa.me/917404641188" target="_blank" rel="noopener">WhatsApp +91 74046 41188</a></p>
+    <p><a href="https://www.linkedin.com/in/sneha-choudhary-58a5552a8/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/snehchoudhary" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+  <form id="form">
+    <input name="Name" placeholder="Your name" aria-label="Your name" required>
+    <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="Message" rows="5" placeholder="About your project" aria-label="About your project" required></textarea>
+    <button class="btn">Send message</button>
+    <p id="msg" role="status"></p>
+  </form>
+</section>
+<footer class="wrap">© 2026 Sneha Choudhary</footer>
+
+<script>
+const log = document.getElementById('log');
+let paid = false;
+const add = (t, c) => { const li = document.createElement('li'); li.textContent = t; li.className = c; log.append(li); };
+document.getElementById('pay').onclick = () => {
+  if (paid) return add('Same request key. Duplicate blocked, no money moved.', 'warn');
+  paid = true; log.innerHTML = '';
+  add('Debit: your account −₹500', 'ok'); add('Credit: shop account +₹500', 'ok');
+};
+document.getElementById('reset').onclick = () => { paid = false; log.innerHTML = '<li>Waiting for a payment.</li>'; };
+
+const form = document.getElementById('form'), msg = document.getElementById('msg');
+form.onsubmit = async e => {
+  e.preventDefault(); msg.textContent = 'Sending…';
+  try {
+    const r = await fetch('https://script.google.com/macros/s/AKfycbwStZM7uIhdzyEydc-rjVlNqWVS-I71pNX4XVJx3nDe5vtxCCbKLFY6aSgxlVjr914-/exec', { method: 'POST', body: new FormData(form) });
+    if (!r.ok) throw 0;
+    msg.textContent = 'Message sent. I’ll reply by email.'; form.reset();
+  } catch { msg.textContent = 'Message not sent. Please email me directly.'; }
+};
+
+if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
+  document.querySelectorAll('.grid article, figure, .tilt').forEach(el => {
+    el.classList.add('tilt');
+    el.onmousemove = e => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      el.style.transform = `perspective(700px) rotateY(${x * 14}deg) rotateX(${-y * 14}deg) scale(1.03)`;
+    };
+    el.onmouseleave = () => el.style.transform = '';
+  });
+</script>
+<script src="chat.js"></script>
+</body>
+</html>

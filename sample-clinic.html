@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sunrise Dental Clinic (concept site)</title>
+<style>
+body{margin:0;font:17px/1.6 system-ui,sans-serif;background:#f4fbff;color:#12324a}
+main{width:min(900px,90%);margin:auto;padding:24px 0}
+h1{font-size:2.6rem;line-height:1.15}
+.note{background:#fff3cd;padding:8px 14px;border-radius:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.cards div,form{background:#fff;border-radius:14px;padding:20px}
+input,button{width:100%;box-sizing:border-box;padding:12px;margin:6px 0;border-radius:8px;border:1px solid #bcd;font:inherit}
+button{background:#0369a1;color:#fff;border:0;cursor:pointer}
+</style></head><body><main>
+<p class="note">Concept site by Sneha Choudhary. This clinic is fictional.</p>
+<h1>Gentle dental care for your whole family</h1>
+<p>Open Monday to Saturday, 10 am to 7 pm.</p>
+<div class="cards"><div><h2>Check-ups</h2><p>Routine exams and cleaning.</p></div><div><h2>Fillings</h2><p>Tooth-coloured repairs.</p></div><div><h2>Braces</h2><p>Straightening for teens and adults.</p></div></div>
+<h2>Request an appointment</h2>
+<form onsubmit="event.preventDefault();this.reset();done.textContent='Demo only: no request was sent.'">
+<input placeholder="Your name" aria-label="Your name" required><input type="tel" placeholder="Phone number" aria-label="Phone number" required><input type="date" aria-label="Preferred date" required>
+<button>Request appointment</button><p id="done" role="status"></p></form>
+</main></body></html>
